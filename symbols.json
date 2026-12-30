@@ -1,5 +1,5 @@
 {
-  "namespace": "s1",
+  "namespace": "s2",
   "names": [
     "?GetLayoutConstant@@YAHW4LayoutConstant@@@Z",
     "?GetLayoutInsets@@YA?AVInsets@gfx@@W4LayoutInset@@@Z",
@@ -11,6 +11,7 @@
     "??0ContentsContainerView@@QEAA@PEAVBrowserView@@@Z",
     "?SetBorderRoundedCornersFrom@ContentsContainerView@@AEAAXAEBVRoundedCornersF@gfx@@@Z",
     "?GetColor@ColorProvider@ui@@QEBAIH@Z",
-    "?ChromeColorIdToCSSColorId@@YA?AV?$basic_string_view@DU?$char_traits@D@__Cr@std@@@__Cr@std@@H@Z"
+    "?ChromeColorIdToCSSColorId@@YA?AV?$basic_string_view@DU?$char_traits@D@__Cr@std@@@__Cr@std@@H@Z",
+    "?ColorIdToCSSColorId@ui@@YA?AV?$basic_string_view@DU?$char_traits@D@__Cr@std@@@__Cr@std@@H@Z"
   ]
 }

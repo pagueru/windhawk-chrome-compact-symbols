@@ -18,7 +18,7 @@ NAMES = ["?A@@YAXXZ", "?B@@YAXXZ", "?C@@YAXXZ"]
 CODE = SimpleNamespace(executable=True)
 DATA = SimpleNamespace(executable=False)
 DATA_START = 0x5000
-SYMBOL_COUNT = 11
+SYMBOL_COUNT = 12
 
 
 def found(*rvas: int, alias: str | None = None) -> SimpleNamespace:
@@ -83,9 +83,9 @@ class SymbolListTest(unittest.TestCase):
     """Lista publicada."""
 
     def test_names_come_from_symbols_json(self) -> None:
-        """São onze nomes, sem repetição, começando pelas barras."""
+        """São doze nomes, sem repetição, começando pelas barras."""
         config = extract.load_symbols()
-        assert config.namespace == "s1"
+        assert config.namespace == "s2"
         assert len(config.names) == SYMBOL_COUNT
         assert len(set(config.names)) == SYMBOL_COUNT
         assert config.names[0] == "?GetLayoutConstant@@YAHW4LayoutConstant@@@Z"

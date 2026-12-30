@@ -1,5 +1,5 @@
 {
-  "namespace": "s5",
+  "namespace": "s6",
   "names": [
     "?GetLayoutConstant@@YAHW4LayoutConstant@@@Z",
     "?GetLayoutInsets@@YA?AVInsets@gfx@@W4LayoutInset@@@Z",
@@ -17,6 +17,11 @@
     "?UpdateState@ContentsContainerOutline@@QEAAX_N0@Z",
     "?OnPaint@ContentsContainerOutline@@EEAAXPEAVCanvas@gfx@@@Z",
     "?GetPath@ContentsContainerOutline@@SA?AVSkPath@@AEBVRectF@gfx@@MMAEBVSizeF@4@@Z",
-    "?SetVisible@View@views@@UEAAX_N@Z"
+    "?SetVisible@View@views@@UEAAX_N@Z",
+    "?DoPreLayoutComputations@BrowserViewTabbedLayoutImpl@@MEAAXAEBUBrowserLayoutParams@@@Z",
+    "?CalculateProposedLayout@ShadowOverlayView@@EEBA?AUProposedLayout@views@@AEBVSizeBounds@3@@Z",
+    "?AddHeaderView@SidePanel@@QEAAXV?$unique_ptr@VView@views@@U?$default_delete@VView@views@@@__Cr@std@@@__Cr@std@@@Z",
+    "?RemoveHeaderView@SidePanel@@QEAAXXZ",
+    "?CreateEmptyBorder@views@@YA?AV?$unique_ptr@VBorder@views@@U?$default_delete@VBorder@views@@@__Cr@std@@@__Cr@std@@AEBVInsets@gfx@@@Z"
   ]
 }

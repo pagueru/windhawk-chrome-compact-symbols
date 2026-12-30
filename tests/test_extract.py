@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import sys
 import tempfile
 import unittest
@@ -101,6 +102,8 @@ class RunTest(unittest.TestCase):
             path.write_bytes(b"dll")
 
         with (
+            # No GitHub, o commit da execução entra no texto
+            mock.patch.dict(os.environ, {"GITHUB_SHA": ""}),
             mock.patch.object(extract, "load_symbols", return_value=symbols),
             mock.patch.object(extract.build_cache, "serving_versions", return_value=["1.0.0.1"]),
             mock.patch.object(extract, "fetch_dll", side_effect=write_dll) as self.fetch,

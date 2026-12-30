@@ -1,3 +1,14 @@
 {
-  "builds": {}
+  "builds": {
+    "159.0.8154.113": {
+      "pdbId": "841189E7A4F44DB54C4C44205044422E1",
+      "channels": [
+        "stable"
+      ],
+      "namespaces": [
+        "s1"
+      ],
+      "added": "2026-12-30"
+    }
+  }
 }

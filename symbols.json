@@ -1,5 +1,5 @@
 {
-  "namespace": "s4",
+  "namespace": "s5",
   "names": [
     "?GetLayoutConstant@@YAHW4LayoutConstant@@@Z",
     "?GetLayoutInsets@@YA?AVInsets@gfx@@W4LayoutInset@@@Z",
@@ -13,10 +13,10 @@
     "?GetColor@ColorProvider@ui@@QEBAIH@Z",
     "?ChromeColorIdToCSSColorId@@YA?AV?$basic_string_view@DU?$char_traits@D@__Cr@std@@@__Cr@std@@H@Z",
     "?ColorIdToCSSColorId@ui@@YA?AV?$basic_string_view@DU?$char_traits@D@__Cr@std@@@__Cr@std@@H@Z",
-    "?SetCorners@CustomCornersBackground@@QEAAXAEBV?$CornerMapT@W4CornerOrientation@@UCorner@CustomCornersBackground@@@CustomCorners@@@Z",
-    "?SetOutline@CustomCornersBackground@@QEAAXAEBUOutline@1@@Z",
-    "?CalculateTopContainerLayout@BrowserViewTabbedLayoutImpl@@MEBA?AVRect@gfx@@AEAUProposedLayout@BrowserViewLayoutImpl@@UBrowserLayoutParams@@_N@Z",
-    "??0CustomFloatingCorner@@QEAA@AEAVBrowserView@@W4CornerOrientation@@W4ShapeContextTokens@views@@V?$variant@V?$StrongAlias@VFrameThemeTag@@Umonostate@__Cr@std@@@base@@V?$StrongAlias@VToolbarThemeTag@@Umonostate@__Cr@std@@@2@H@__Cr@std@@V?$optional@H@67@_N@Z",
-    "?OnPaint@CustomFloatingCorner@@UEAAXPEAVCanvas@gfx@@@Z"
+    "??0ContentsContainerOutline@@QEAA@PEAVView@views@@@Z",
+    "?UpdateState@ContentsContainerOutline@@QEAAX_N0@Z",
+    "?OnPaint@ContentsContainerOutline@@EEAAXPEAVCanvas@gfx@@@Z",
+    "?GetPath@ContentsContainerOutline@@SA?AVSkPath@@AEBVRectF@gfx@@MMAEBVSizeF@4@@Z",
+    "?SetVisible@View@views@@UEAAX_N@Z"
   ]
 }

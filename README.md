@@ -4,9 +4,9 @@ Endereços de algumas funções do Chrome estável para Windows x64, para um mod
 
 - `symbols.json`: as funções procuradas.
 - `extract.py`: acha o PDB de cada versão e grava os endereços. Endereço ausente, fora do código ou dividido com outra função sai vazio, e o fluxo termina em falha.
-- Branch `symbol-cache`: `s4/pdb_<id>.txt`, no formato que o Windhawk lê pela opção `onlineCacheUrl`, e `index.json`.
+- Branch `symbol-cache`: `s5/pdb_<id>.txt`, no formato que o Windhawk lê pela opção `onlineCacheUrl`, e `index.json`.
 
-Ao mudar `symbols.json`, troque também o `namespace` (`s5`, `s6`...) e a URL no mod, porque versão já publicada não é refeita. O Windhawk guarda no PC os endereços que já leu: corrigir um arquivo publicado não basta, é preciso apagar o valor `pdb_<id>` do `SymbolCache` do mod.
+Ao mudar `symbols.json`, troque também o `namespace` (`s6`, `s7`...) e a URL no mod, porque versão já publicada não é refeita. O Windhawk guarda no PC os endereços que já leu: corrigir um arquivo publicado não basta, é preciso apagar o valor `pdb_<id>` do `SymbolCache` do mod.
 
 Em repositório público, o GitHub desliga o agendamento após 60 dias sem atividade. Se isso acontecer, reative o fluxo na aba Actions.
 

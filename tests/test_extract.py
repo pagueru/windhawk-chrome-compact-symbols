@@ -85,7 +85,7 @@ class SymbolListTest(unittest.TestCase):
     def test_names_come_from_symbols_json(self) -> None:
         """São dezessete nomes, sem repetição, começando pelas barras."""
         config = extract.load_symbols()
-        assert config.namespace == "s4"
+        assert config.namespace == "s5"
         assert len(config.names) == SYMBOL_COUNT
         assert len(set(config.names)) == SYMBOL_COUNT
         assert config.names[0] == "?GetLayoutConstant@@YAHW4LayoutConstant@@@Z"

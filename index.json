@@ -1,7 +1,27 @@
 {
   "builds": {
+    "159.0.8154.109": {
+      "pdbId": "18C51026D7D880184C4C44205044422E1",
+      "channels": [
+        "stable"
+      ],
+      "namespaces": [
+        "s1"
+      ],
+      "added": "2026-12-30"
+    },
     "159.0.8154.113": {
       "pdbId": "841189E7A4F44DB54C4C44205044422E1",
+      "channels": [
+        "stable"
+      ],
+      "namespaces": [
+        "s1"
+      ],
+      "added": "2026-12-30"
+    },
+    "160.0.8195.44": {
+      "pdbId": "0D098756044BF36C4C4C44205044422E1",
       "channels": [
         "stable"
       ],
